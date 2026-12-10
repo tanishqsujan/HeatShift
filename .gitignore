@@ -3,7 +3,7 @@
 Venv/
 __pycache__/
 *.pyc
-d
+
 knowledge_base/index/
 outputs/*
 !outputs/.gitkeep
