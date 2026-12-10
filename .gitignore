@@ -1,12 +1,9 @@
-# secrets, never commit these
 .env
 
-# python
 Venv/
 __pycache__/
 *.pyc
 
-# generated files
 knowledge_base/index/
 outputs/*
 !outputs/.gitkeep
