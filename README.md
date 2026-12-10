@@ -128,7 +128,7 @@ No GPU is needed.
    ```
  
 4. **Add your Groq API key**
-   - Copy `.env.example` and name the copy `.env` (same folder as `app.py`).
+   - Create .env
    - Open `.env` and paste your key after the equals sign, with no quotes:
      ```
      GROQ_API_KEY=your_key_here
