@@ -1,0 +1,11 @@
+# versions will be pinned later with: pip freeze > requirements.txt
+langgraph
+openai
+sentence-transformers
+faiss-cpu
+streamlit
+pandas
+python-docx
+python-dotenv
+requests
+numpy
